@@ -156,7 +156,11 @@ const Projects = () => {
           <p className="text-muted-foreground mb-4">
             Want to see more projects or collaborate on something new?
           </p>
-          <Button size="lg" className="bg-gradient-primary border-0">
+          <Button 
+            size="lg" 
+            className="bg-gradient-primary border-0"
+            onClick={() => window.open('https://github.com/praveen-89', '_blank')}
+          >
             <Github className="w-4 h-4 mr-2" />
             View All on GitHub
           </Button>

@@ -40,7 +40,7 @@ const Hero = () => {
               <Button 
                 size="lg" 
                 variant="outline" 
-                className="border-white/30 text-white hover:bg-white/10"
+                className="border-black/30 bg-black-light text-white hover:bg-accent-light"
                 asChild
               >
                 <a href="/Praveen_Gupta_Resume.pdf" download="Praveen_Gupta_Resume.pdf">
