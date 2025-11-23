@@ -7,68 +7,75 @@ import { ExternalLink, Github, Filter } from "lucide-react";
 const Projects = () => {
   const [activeFilter, setActiveFilter] = useState("All");
 
-  const filters = ["All", "AI/ML", "Full Stack", "Computer Vision", "Backend"];
+  const filters = ["All", "AI/ML", "Full Stack", "Data Analytics", "NLP", "Backend"];
 
   const projects = [
     {
-      title: "Task Manager API",
-      description: "A comprehensive REST API with JWT authentication, user management, and task operations built with Express.js and MongoDB. Features secure authentication, CRUD operations, and data validation.",
-      category: "Backend",
-      tech: ["Express.js", "MongoDB", "JWT", "Node.js", "REST API"],
-      github: "https://github.com/praveen-89/Task-Manager-API.git",
+      title: "Website Traffic & Engagement Analysis",
+      description:
+        "A complete data analysis project exploring user behavior, engagement metrics, session patterns, and performance using Python and visualization tools.",
+      category: "Data Analytics",
+      tech: ["Python", "Pandas", "Matplotlib", "EDA", "Visualization"],
+      github: "https://github.com/manoj1234-ms/webiste-analysis",
       demo: "#",
-      image: "🔗"
+      image: "📊",
     },
     {
-      title: "Library Management with Computer Vision",
-      description: "AI-powered library system using YOLO object detection and MediaPipe for automated book tracking and inventory management. Enhances efficiency through computer vision.",
-      category: "Computer Vision",
-      tech: ["YOLO", "MediaPipe", "Python", "Computer Vision", "AI"],
-      github: "https://github.com/praveen-89/Library-Monitering-System-with-Computer-Vision.git",
-      demo: "#",
-      image: "📚"
-    },
-    {
-      title: "Banking Management System",
-      description: "Core banking application developed in C++ featuring account management, transaction processing, balance inquiries, and secure data handling with file-based storage.",
-      category: "Backend",
-      tech: ["C++", "File System", "OOP", "Data Structures"],
-      github: "https://github.com/praveen-89/Banking_Management_System.git",
-      demo: "#",
-      image: "🏦"
-    },
-    {
-      title: "Kidney Stone Detection",
-      description: "Machine learning model for medical diagnosis built on IBM WatsonX platform. Uses advanced algorithms to predict and classify kidney stones from medical imaging data.",
+      title: "Customer Behaviour Analysis",
+      description:
+        "A machine learning–driven analysis of customer segmentation, purchasing patterns, RFM scoring, and actionable insights.",
       category: "AI/ML",
-      tech: ["IBM WatsonX", "Machine Learning", "Python", "Medical AI"],
-      github: "#",
-      demo: "https://www.linkedin.com/posts/praveen-gupta-6757a928b_machinelearning-ibm-watsonx-activity-7345110369033441280--dtW?utm_source=share&utm_medium=member_android&rcm=ACoAAEZrLnkBNeCQjNuhQWwxVDdTvNuWFFf3AWc",
-      image: "🏥"
-    },
-    {
-      title: "Tweet Generator",
-      description: "AI-powered tweet generation system using Natural Language Processing. Creates contextually relevant and engaging tweets based on user input and trending topics.",
-      category: "AI/ML",
-      tech: ["Python", "NLP", "Gen AI", "Text Generation"],
-      github: "#",
+      tech: ["Machine Learning", "Python", "EDA", "RFM Model"],
+      github: "https://github.com/manoj1234-ms/Customer-Behaviour-Analysis",
       demo: "#",
-      image: "🐦"
+      image: "🛍️",
     },
     {
-      title: "Full-Stack E-commerce Platform",
-      description: "Complete e-commerce solution with user authentication, product catalog, shopping cart, payment integration, and admin dashboard. Built with modern web technologies.",
+      title: "AI Voice Interview System",
+      description:
+        "Real-time AI interview-taking system using Flask, OpenAI API, Whisper STT, and GPT evaluation for automated interview scoring.",
+      category: "AI/ML",
+      tech: ["Flask", "OpenAI API", "Whisper", "Speech Recognition", "Python"],
+      github: "https://github.com/manoj1234-ms/ai_voice-_interview",
+      demo: "#",
+      image: "🎤",
+    },
+    {
+      title: "Book Review Sentiment Analysis",
+      description:
+        "NLP-powered sentiment analysis system for classifying book reviews using text preprocessing and machine learning models.",
+      category: "NLP",
+      tech: ["Python", "NLP", "ML Models", "Text Classification"],
+      github: "https://github.com/manoj1234-ms/Book-review",
+      demo: "#",
+      image: "📚",
+    },
+    {
+      title: "AI MCQ Generator",
+      description:
+        "AI-based MCQ generator using NLP for topic extraction, question formulation, and auto-evaluation.",
+      category: "AI/ML",
+      tech: ["Python", "NLP", "Gen AI", "Text Processing"],
+      github: "https://github.com/manoj1234-ms/mcq_generator",
+      demo: "#",
+      image: "📝",
+    },
+    {
+      title: "Instagram Clone",
+      description:
+        "A complete full-stack Instagram clone with authentication, posting, image upload, user profiles, and responsive UI.",
       category: "Full Stack",
-      tech: ["React", "Node.js", "MongoDB", "Express.js", "Stripe"],
-      github: "#",
+      tech: ["React", "Node.js", "MongoDB", "Express.js"],
+      github: "https://github.com/manoj1234-ms/Instagramclone",
       demo: "#",
-      image: "🛒"
-    }
+      image: "📸",
+    },
   ];
 
-  const filteredProjects = activeFilter === "All" 
-    ? projects 
-    : projects.filter(project => project.category === activeFilter);
+  const filteredProjects =
+    activeFilter === "All"
+      ? projects
+      : projects.filter((project) => project.category === activeFilter);
 
   return (
     <section id="projects" className="py-20 bg-secondary/30">
@@ -76,7 +83,8 @@ const Projects = () => {
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            A showcase of my technical projects demonstrating expertise in AI/ML, full-stack development, and innovative solutions
+            A showcase of my technical projects demonstrating expertise in AI/ML, full-stack development,
+            NLP, and data-driven solutions
           </p>
         </div>
 
@@ -88,9 +96,9 @@ const Projects = () => {
               variant={activeFilter === filter ? "default" : "outline"}
               onClick={() => setActiveFilter(filter)}
               className={`${
-                activeFilter === filter 
-                ? "bg-gradient-primary border-0 text-white" 
-                : "border-primary/20 hover:border-primary"
+                activeFilter === filter
+                  ? "bg-gradient-primary border-0 text-white"
+                  : "border-primary/20 hover:border-primary"
               }`}
             >
               <Filter className="w-4 h-4 mr-2" />
@@ -102,7 +110,10 @@ const Projects = () => {
         {/* Projects Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredProjects.map((project, index) => (
-            <Card key={index} className="card-hover bg-gradient-card border-0 overflow-hidden">
+            <Card
+              key={index}
+              className="card-hover bg-gradient-card border-0 overflow-hidden"
+            >
               <CardHeader className="pb-4">
                 <div className="flex items-center justify-between mb-3">
                   <div className="text-3xl">{project.image}</div>
@@ -112,11 +123,12 @@ const Projects = () => {
                 </div>
                 <CardTitle className="text-xl font-bold">{project.title}</CardTitle>
               </CardHeader>
+
               <CardContent>
                 <p className="text-muted-foreground mb-4 leading-relaxed">
                   {project.description}
                 </p>
-                
+
                 <div className="flex flex-wrap gap-2 mb-6">
                   {project.tech.map((tech, techIndex) => (
                     <Badge key={techIndex} variant="outline" className="text-xs">
@@ -124,23 +136,23 @@ const Projects = () => {
                     </Badge>
                   ))}
                 </div>
-                
+
                 <div className="flex space-x-3">
-                  <Button 
-                    size="sm" 
-                    variant="outline" 
+                  <Button
+                    size="sm"
+                    variant="outline"
                     className="flex-1"
-                    onClick={() => project.github && window.open(project.github, '_blank')}
-                    disabled={!project.github || project.github === "#"}
+                    onClick={() => window.open(project.github, "_blank")}
                   >
                     <Github className="w-4 h-4 mr-2" />
                     Code
                   </Button>
-                  <Button 
-                    size="sm" 
+
+                  <Button
+                    size="sm"
                     className="flex-1 bg-gradient-accent border-0"
-                    onClick={() => project.demo && project.demo !== "#" && window.open(project.demo, '_blank')}
-                    disabled={!project.demo || project.demo === "#"}
+                    disabled={project.demo === "#"}
+                    onClick={() => project.demo !== "#" && window.open(project.demo, "_blank")}
                   >
                     <ExternalLink className="w-4 h-4 mr-2" />
                     Demo
@@ -154,12 +166,12 @@ const Projects = () => {
         {/* Call to Action */}
         <div className="text-center mt-12">
           <p className="text-muted-foreground mb-4">
-            Want to see more projects or collaborate on something new?
+            Want to see more projects or collaborate on something exciting?
           </p>
-          <Button 
-            size="lg" 
+          <Button
+            size="lg"
             className="bg-gradient-primary border-0"
-            onClick={() => window.open('https://github.com/praveen-89', '_blank')}
+            onClick={() => window.open("https://github.com/manoj1234-ms", "_blank")}
           >
             <Github className="w-4 h-4 mr-2" />
             View All on GitHub

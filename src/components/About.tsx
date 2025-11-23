@@ -5,24 +5,24 @@ const About = () => {
   const highlights = [
     {
       icon: <GraduationCap className="h-6 w-6" />,
-      title: "Education",
-      description: "B.Tech CSE at Gurukul Kangri University"
+      title: "Solid Foundation",
+      description: "B.Tech CSE at Gurukul Kangri University, Haridwar",
     },
     {
       icon: <Target className="h-6 w-6" />,
-      title: "Goal-Oriented",
-      description: "Focused on innovative tech solutions"
+      title: "Full-Stack Dev",
+      description: "React, Node.js, MongoDB, SQL, TypeScript",
     },
     {
       icon: <Users className="h-6 w-6" />,
-      title: "Team Player",
-      description: "Strong collaboration and leadership skills"
+      title: "Collaborative",
+      description: "Strong teamwork, mentoring, and communication",
     },
     {
       icon: <Lightbulb className="h-6 w-6" />,
       title: "Problem Solver",
-      description: "Creative approach to technical challenges"
-    }
+      description: "DSA expertise, system design, debugging mastery",
+    },
   ];
 
   return (
@@ -31,7 +31,8 @@ const About = () => {
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">About Me</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Get to know more about my background, goals, and what drives my passion for technology
+            Get to know more about my background, goals, and what drives my
+            passion for technology
           </p>
         </div>
 
@@ -39,21 +40,31 @@ const About = () => {
           {/* Content */}
           <div>
             <h3 className="text-2xl font-bold mb-6 text-primary">
-              Passionate About Innovation & Technology
+              Dedicated Engineer & Full-Stack Developer
             </h3>
             <p className="text-muted-foreground mb-6 leading-relaxed">
-              I am a dedicated Computer Science and Engineering student in my 3rd year at 
-              Gurukul Kangri University, Haridwar. My journey in technology is driven by a 
-              deep passion for artificial intelligence, machine learning, and full-stack development.
+              I'm Manoj Sharma, a third-year Computer Science and Engineering
+              student at Gurukul Kangri University, Haridwar. I'm passionate
+              about building scalable web applications and exploring emerging
+              technologies in AI, cloud computing, and DevOps.
             </p>
             <p className="text-muted-foreground mb-6 leading-relaxed">
-              Through hands-on internships, real-world projects, and continuous learning, 
-              I've developed expertise in programming languages like Python, Java, and JavaScript, 
-              along with cutting-edge technologies in AI and cloud computing.
+              With a strong foundation in programming (Python, Java, JavaScript,
+              TypeScript, C++), I've hands-on experience with full-stack
+              development using React, Node.js, and modern tooling. I'm adept at
+              problem-solving, system design, and have contributed to several
+              open-source projects.
+            </p>
+            <p className="text-muted-foreground mb-6 leading-relaxed">
+              Beyond academics, I'm driven by curiosity and a commitment to
+              continuous learning. I thrive in collaborative environments and am
+              always ready to take on challenging projects that push my
+              technical boundaries and contribute meaningful solutions.
             </p>
             <p className="text-muted-foreground mb-8 leading-relaxed">
-              My goal is to contribute to innovative tech solutions that can make a positive 
-              impact on society while continuously expanding my knowledge and skills in emerging technologies.
+              When I'm not coding, I enjoy exploring new technologies,
+              contributing to open-source communities, and sharing knowledge
+              with peers through mentoring and technical discussions.
             </p>
 
             {/* Academic Timeline */}
@@ -61,22 +72,32 @@ const About = () => {
               <div className="flex items-center space-x-4">
                 <div className="w-3 h-3 bg-primary rounded-full"></div>
                 <div>
-                  <h4 className="font-semibold">B.Tech Computer Science & Engineering</h4>
-                  <p className="text-sm text-muted-foreground">Gurukul Kangri University, Haridwar (2023-2027) • CGPA: 6.50</p>
+                  <h4 className="font-semibold">
+                    B.Tech Computer Science & Engineering
+                  </h4>
+                  <p className="text-sm text-muted-foreground">
+                    Gurukul Kangri University, Haridwar • 2023–2027 • CGPA: 7.80
+                  </p>
                 </div>
               </div>
               <div className="flex items-center space-x-4">
                 <div className="w-3 h-3 bg-accent rounded-full"></div>
                 <div>
-                  <h4 className="font-semibold">Higher Secondary Education</h4>
-                  <p className="text-sm text-muted-foreground">Mahatma Gandhi Intermediate College, Gorakhpur (2022) • 67.2%</p>
+                  <h4 className="font-semibold">Senior Secondary (12th)</h4>
+                  <p className="text-sm text-muted-foreground">
+                    Bajrang Modern Sr. Sec. School, Bharatpur, Rajasthan •
+                    98.40%
+                  </p>
                 </div>
               </div>
               <div className="flex items-center space-x-4">
                 <div className="w-3 h-3 bg-accent rounded-full"></div>
                 <div>
-                  <h4 className="font-semibold">Secondary Education</h4>
-                  <p className="text-sm text-muted-foreground">Mahatma Gandhi Intermediate College, Gorakhpur (2020) • 79.83%</p>
+                  <h4 className="font-semibold">Secondary (10th)</h4>
+                  <p className="text-sm text-muted-foreground">
+                    Bajrang Modern Sr. Sec. School, Bharatpur, Rajasthan •
+                    92.67%
+                  </p>
                 </div>
               </div>
             </div>
@@ -85,7 +106,10 @@ const About = () => {
           {/* Highlights Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {highlights.map((highlight, index) => (
-              <Card key={index} className="card-hover bg-gradient-card border-0">
+              <Card
+                key={index}
+                className="card-hover bg-gradient-card border-0"
+              >
                 <CardContent className="p-6">
                   <div className="flex items-center space-x-4 mb-3">
                     <div className="p-3 bg-primary/10 rounded-lg text-primary">
@@ -93,7 +117,9 @@ const About = () => {
                     </div>
                   </div>
                   <h4 className="font-semibold mb-2">{highlight.title}</h4>
-                  <p className="text-sm text-muted-foreground">{highlight.description}</p>
+                  <p className="text-sm text-muted-foreground">
+                    {highlight.description}
+                  </p>
                 </CardContent>
               </Card>
             ))}

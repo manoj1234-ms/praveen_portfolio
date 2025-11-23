@@ -1,72 +1,86 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Code, Brain, Cloud, Wrench, Users, Star } from "lucide-react";
+import { Code, Brain, Cloud, Wrench, BarChart, Cpu } from "lucide-react";
 
 const Skills = () => {
   const skillCategories = [
+    // Programming Languages
     {
       icon: <Code className="h-6 w-6" />,
       title: "Programming Languages",
       skills: [
-        { name: "Python", level: 90 },
+        { name: "Python", level: 95 },
+        { name: "C++", level: 90 },
         { name: "Java", level: 85 },
-        { name: "JavaScript", level: 80 },
-        { name: "C++", level: 85 },
-        { name: "C", level: 80 },
-        { name: "HTML/CSS", level: 90 }
+        { name: "JavaScript / TypeScript", level: 85 },
+        { name: "SQL", level: 90 }
       ]
     },
+
+    // AI & Machine Learning
     {
       icon: <Brain className="h-6 w-6" />,
       title: "AI & Machine Learning",
       skills: [
-        { name: "Machine Learning", level: 85 },
-        { name: "Computer Vision", level: 80 },
-        { name: "Gen AI", level: 75 },
-        { name: "Deep Learning", level: 70 },
-        { name: "NLP", level: 75 }
+        { name: "Machine Learning", level: 90 },
+        { name: "Deep Learning (CNN, LSTM)", level: 85 },
+        { name: "NLP (LLMs, Transformers)", level: 90 },
+        { name: "Generative AI (OpenAI, RAG)", level: 90 },
+        { name: "Computer Vision", level: 85 },
+        { name: "Model Validation & Experiments", level: 85 }
       ]
     },
+
+    // Cloud & DevOps
     {
       icon: <Cloud className="h-6 w-6" />,
-      title: "Technical Skills",
+      title: "Cloud & DevOps",
       skills: [
-        { name: "Full-Stack Development", level: 85 },
-        { name: "Cloud Computing", level: 80 },
-        { name: "SQL & DBMS", level: 85 },
-        { name: "Flask", level: 80 },
-        { name: "REST APIs", level: 85 }
+        { name: "Azure ML", level: 90 },
+        { name: "AWS Cloud", level: 80 },
+        { name: "Oracle Cloud", level: 85 },
+        { name: "IBM Cloud", level: 75 },
+        { name: "Git & GitHub", level: 90 }
       ]
     },
+
+    // Frameworks & Libraries
     {
       icon: <Wrench className="h-6 w-6" />,
-      title: "Tools & Technologies",
+      title: "Frameworks & Libraries",
       skills: [
-        { name: "Git & GitHub", level: 85 },
-        { name: "MongoDB", level: 80 },
-        { name: "Express.js", level: 75 },
-        { name: "React", level: 80 },
-        { name: "Node.js", level: 75 }
+        { name: "React.js / Next.js", level: 85 },
+        { name: "Flask", level: 90 },
+        { name: "Node.js / Express.js", level: 80 },
+        { name: "TensorFlow", level: 80 },
+        { name: "PyTorch", level: 80 },
+        { name: "Scikit-learn & Pandas", level: 90 }
       ]
     },
+
+    // Data Analytics & Visualization
     {
-      icon: <Users className="h-6 w-6" />,
-      title: "Soft Skills",
+      icon: <BarChart className="h-6 w-6" />,
+      title: "Data Analytics & Visualization",
       skills: [
-        { name: "Problem Solving", level: 90 },
-        { name: "Team Leadership", level: 85 },
-        { name: "Communication", level: 85 },
-        { name: "Time Management", level: 80 },
-        { name: "Project Management", level: 75 }
+        { name: "Power BI", level: 85 },
+        { name: "Tableau", level: 80 },
+        { name: "EDA & Statistical Analysis", level: 90 },
+        { name: "Time-Series Analysis", level: 80 },
+        { name: "Streamlit", level: 85 }
       ]
     },
+
+    // Core CS Fundamentals
     {
-      icon: <Star className="h-6 w-6" />,
-      title: "Other Skills",
+      icon: <Cpu className="h-6 w-6" />,
+      title: "Core Computer Science",
       skills: [
+        { name: "Data Structures & Algorithms", level: 90 },
         { name: "OOP Concepts", level: 90 },
-        { name: "Data Structures", level: 85 },
-        { name: "MS Office Suite", level: 85 },
-        { name: "System Design", level: 70 }
+        { name: "DBMS & SQL", level: 90 },
+        { name: "Operating Systems", level: 80 },
+        { name: "Computer Networks", level: 80 },
+        { name: "Linux / Unix", level: 80 }
       ]
     }
   ];
@@ -74,13 +88,17 @@ const Skills = () => {
   return (
     <section id="skills" className="py-20 bg-background">
       <div className="container mx-auto px-4">
+        
+        {/* Heading */}
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Skills & Expertise</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            A comprehensive overview of my technical and professional skills across various domains
+            A complete portfolio of my programming abilities, AI specialization, cloud experience, and 
+            core computer science strengths.
           </p>
         </div>
 
+        {/* Skill Cards */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {skillCategories.map((category, index) => (
             <Card key={index} className="card-hover bg-gradient-card border-0">
@@ -92,6 +110,7 @@ const Skills = () => {
                   <span className="text-lg">{category.title}</span>
                 </CardTitle>
               </CardHeader>
+
               <CardContent>
                 <div className="space-y-4">
                   {category.skills.map((skill, skillIndex) => (
@@ -100,9 +119,10 @@ const Skills = () => {
                         <span className="text-sm font-medium">{skill.name}</span>
                         <span className="text-xs text-muted-foreground">{skill.level}%</span>
                       </div>
+
                       <div className="skill-bar">
-                        <div 
-                          className="skill-progress" 
+                        <div
+                          className="skill-progress"
                           style={{ width: `${skill.level}%` }}
                         ></div>
                       </div>

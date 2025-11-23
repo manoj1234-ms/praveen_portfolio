@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin, Mail, Download, ArrowRight } from "lucide-react";
-import praveenProfile from "@/assets/praveen-profile.jpg";
+import ManojProfile from "@/assets/myimg - Edited.png";
 
 const Hero = () => {
   return (
@@ -17,11 +17,11 @@ const Hero = () => {
           {/* Content */}
           <div className="text-center lg:text-left">
             <div className="inline-flex items-center px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full text-white/90 text-sm font-medium mb-6">
-              👋 Hello, I'm Praveen Gupta
+              👋 Hello, I'm Manoj Sharma
             </div>
             
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-              AI & Full-Stack
+              Data Analyst , Ai & Full-Stack<br />
               <span className="block bg-gradient-to-r from-accent to-accent-light bg-clip-text text-transparent">
                 Developer
               </span>
@@ -43,7 +43,7 @@ const Hero = () => {
                 className="border-black/30 bg-black-light text-white hover:bg-accent-light"
                 asChild
               >
-                <a href="/Praveen_Gupta_Resume.pdf" download="Praveen_Gupta_Resume.pdf">
+                <a href="/Manoj Sharma.pdf" download="Manoj_Sharma.pdf">
                   <Download className="mr-2 h-4 w-4" />
                   Download Resume
                 </a>
@@ -51,15 +51,15 @@ const Hero = () => {
             </div>
             
             <div className="flex justify-center lg:justify-start space-x-6">
-              <a href="https://github.com/praveen-89" target="_blank" rel="noopener noreferrer" 
+              <a href="https://github.com/manoj1234-ms" target="_blank" rel="noopener noreferrer" 
                  className="text-white/70 hover:text-accent transition-smooth">
                 <Github size={24} />
               </a>
-              <a href="https://linkedin.com/in/praveen-gupta-6757a928b" target="_blank" rel="noopener noreferrer"
+              <a href="https://www.linkedin.com/in/manoj-sharma-207434289/" target="_blank" rel="noopener noreferrer"
                  className="text-white/70 hover:text-accent transition-smooth">
                 <Linkedin size={24} />
               </a>
-              <a href="mailto:praveen.strange0@gmail.com"
+              <a href="mailto:manoj774262@gmail.com"
                  className="text-white/70 hover:text-accent transition-smooth">
                 <Mail size={24} />
               </a>
@@ -71,8 +71,8 @@ const Hero = () => {
             <div className="relative">
               <div className="w-80 h-80 rounded-full overflow-hidden border-4 border-white/20 shadow-large hero-float">
                 <img 
-                  src={praveenProfile} 
-                  alt="Praveen Gupta - AI & Full-Stack Developer"
+                  src={ManojProfile} 
+                  alt="Manoj Sharma - AI & Full-Stack Developer"
                   className="w-full h-full object-cover"
                 />
               </div>

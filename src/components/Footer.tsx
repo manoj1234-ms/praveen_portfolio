@@ -6,19 +6,19 @@ const Footer = () => {
   const socialLinks = [
     {
       icon: <Github size={20} />,
-      href: "https://github.com/praveen-89",
-      label: "GitHub"
+      href: "https://github.com/manoj1234-ms",
+      label: "GitHub",
     },
     {
       icon: <Linkedin size={20} />,
-      href: "https://linkedin.com/in/praveen-gupta-6757a928b",
-      label: "LinkedIn"
+      href: "https://www.linkedin.com/in/manoj-sharma-207434289/",
+      label: "LinkedIn",
     },
     {
       icon: <Mail size={20} />,
-      href: "mailto:praveen.strange0@gmail.com",
-      label: "Email"
-    }
+      href: "mailto:manojsharma02620@gmail.com",
+      label: "Email",
+    },
   ];
 
   const quickLinks = [
@@ -27,7 +27,7 @@ const Footer = () => {
     { name: "Skills", href: "#skills" },
     { name: "Projects", href: "#projects" },
     { name: "Experience", href: "#experience" },
-    { name: "Contact", href: "#contact" }
+    { name: "Contact", href: "#contact" },
   ];
 
   return (
@@ -37,11 +37,12 @@ const Footer = () => {
           {/* Brand Section */}
           <div>
             <h3 className="text-xl font-bold mb-4 bg-gradient-accent bg-clip-text text-transparent">
-              Praveen Gupta
+              Manoj Sharma
             </h3>
             <p className="text-background/70 leading-relaxed">
-              AI & Full-Stack Developer passionate about creating innovative tech solutions. 
-              Let's build something amazing together!
+              Frontend & Full-Stack Developer focused on accessible,
+              high-performance web experiences. I build user-friendly interfaces
+              and end-to-end applications.
             </p>
           </div>
 
@@ -65,9 +66,13 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4">Connect</h4>
             <div className="space-y-2 mb-4">
-              <p className="text-background/70 text-sm">praveen.strange0@gmail.com</p>
-              <p className="text-background/70 text-sm">+91 8924928266</p>
-              <p className="text-background/70 text-sm">Haridwar, Uttarakhand</p>
+              <p className="text-background/70 text-sm">
+                manojsharma02620@gmail.com
+              </p>
+              <p className="text-background/70 text-sm">+91 7742626735</p>
+              <p className="text-background/70 text-sm">
+                Haridwar, Uttarakhand, India
+              </p>
             </div>
             <div className="flex space-x-4">
               {socialLinks.map((social, index) => (
@@ -90,10 +95,11 @@ const Footer = () => {
         <div className="border-t border-background/20 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-background/70 text-sm">
-              © {currentYear} Praveen Gupta. All rights reserved.
+              © {currentYear} Manoj Sharma. All rights reserved.
             </p>
             <p className="text-background/70 text-sm flex items-center">
-              Made with <Heart size={16} className="mx-1 text-accent" /> and lots of coffee
+              Made with <Heart size={16} className="mx-1 text-accent" /> and
+              lots of coffee
             </p>
           </div>
         </div>

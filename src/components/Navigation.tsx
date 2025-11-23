@@ -37,7 +37,7 @@ const Navigation = () => {
           <div className="relative group">
             <div className="absolute -inset-1 bg-gradient-primary rounded-lg blur opacity-25 group-hover:opacity-40 transition-opacity duration-300"></div>
             <div className="relative text-xl font-bold bg-gradient-primary bg-clip-text text-transparent hover:scale-105 transition-transform duration-300 cursor-pointer">
-              Praveen Gupta
+              Manoj Sharma
             </div>
           </div>
 
