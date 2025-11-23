@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/3b72170b-1c7f-4504-9dd1-707ada3932df
+**URL**: https://manoj-sharma.vercel.app/
 
 ## How can I edit this code?
 
